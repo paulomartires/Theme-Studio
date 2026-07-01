@@ -1,13 +1,13 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@fontsource-variable/geist";
+@import "@fontsource-variable/dm-sans";
 
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
     --font-heading: var(--font-sans);
-    --font-sans: 'Geist Variable', sans-serif;
+    --font-sans: 'DM Sans Variable', sans-serif;
     --color-sidebar-ring: var(--sidebar-ring);
     --color-sidebar-border: var(--sidebar-border);
     --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -84,37 +84,34 @@
 }
 
 .dark {
-    --background: oklch(0.145 0 0);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.205 0 0);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.205 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.922 0 0);
-    --primary-foreground: oklch(0.205 0 0);
-    --secondary: oklch(0.269 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.269 0 0);
-    --muted-foreground: oklch(0.708 0 0);
-    --accent: oklch(0.269 0 0);
-    --accent-foreground: oklch(0.985 0 0);
-    --destructive: oklch(0.704 0.191 22.216);
-    --border: oklch(1 0 0 / 10%);
-    --input: oklch(1 0 0 / 15%);
-    --ring: oklch(0.556 0 0);
-    --chart-1: oklch(0.87 0 0);
-    --chart-2: oklch(0.556 0 0);
-    --chart-3: oklch(0.439 0 0);
-    --chart-4: oklch(0.371 0 0);
-    --chart-5: oklch(0.269 0 0);
-    --sidebar: oklch(0.205 0 0);
-    --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.488 0.243 264.376);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.269 0 0);
-    --sidebar-accent-foreground: oklch(0.985 0 0);
-    --sidebar-border: oklch(1 0 0 / 10%);
-    --sidebar-ring: oklch(0.556 0 0);
+    /* Teal-navy dark palette — matches mask-generator design language */
+    --background: #0c161c;
+    --foreground: #c8d8e4;
+    --card: #111d25;
+    --card-foreground: #c8d8e4;
+    --popover: #111d25;
+    --popover-foreground: #c8d8e4;
+    --primary: #e87d3e;
+    --primary-foreground: #0c161c;
+    --secondary: #1a2a33;
+    --secondary-foreground: #c8d8e4;
+    --muted: #243a4a;
+    --muted-foreground: #7b9aae;
+    --accent: #1e3040;
+    --accent-foreground: #c8d8e4;
+    --destructive: #e05252;
+    --border: #1e3040;
+    --input: #1a2a33;
+    --ring: #e87d3e;
+    --radius: 3px;
+    --sidebar: #111d25;
+    --sidebar-foreground: #c8d8e4;
+    --sidebar-primary: #e87d3e;
+    --sidebar-primary-foreground: #0c161c;
+    --sidebar-accent: #1a2a33;
+    --sidebar-accent-foreground: #c8d8e4;
+    --sidebar-border: #1e3040;
+    --sidebar-ring: #e87d3e;
 }
 
 @layer base {
